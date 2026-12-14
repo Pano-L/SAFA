@@ -1,0 +1,14 @@
+from __future__ import annotations
+
+# Midpoints of five equal-width intervals on [0, 1].
+LEVEL_CENTERS = (0.1, 0.3, 0.5, 0.7, 0.9)
+LEVEL_BOUNDARIES = (0.2, 0.4, 0.6, 0.8)
+SCORE_NORMALIZATION_MIN = LEVEL_CENTERS[0]
+SCORE_NORMALIZATION_RANGE = LEVEL_CENTERS[-1] - LEVEL_CENTERS[0]
+
+__all__ = [
+    "LEVEL_BOUNDARIES",
+    "LEVEL_CENTERS",
+    "SCORE_NORMALIZATION_MIN",
+    "SCORE_NORMALIZATION_RANGE",
+]

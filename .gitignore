@@ -1,0 +1,9 @@
+/data/
+/outputs/
+/models/
+/.venv/
+/.env
+__pycache__/
+*.py[cod]
+*.pt
+*.safetensors
